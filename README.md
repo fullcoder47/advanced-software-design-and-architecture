@@ -16,6 +16,8 @@ PDP University P01–P12 catch-up study repository. Course Dart example code rec
 | [P10](P10) | Bounded queue | Same; `dart run tool/burst.dart` |
 | [P11](P11) | Idempotency | `dart test`, `dart run bin/main.dart` |
 | [P12](P12) | Read replica and read-your-writes | `docker compose up -d --wait`, `dart test`, `dart run bin/main.dart` |
+| [P12b](P12b) | Two-phase commit and deposit | dart test; Docker live demo |
+| [P12c](P12c) | Saga, transactional outbox, version vectors | dart test; Docker live demo |
 
 Each Dart directory is an independent snapshot. Run `dart pub get` from it before running tests. Stop Docker services before switching snapshots because they use the same ports. Use each practice's own compose project/database, do not remove existing data without checking. See MIDTERM.md and TEST_ALL.ps1.
 

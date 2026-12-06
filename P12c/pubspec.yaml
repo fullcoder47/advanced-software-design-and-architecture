@@ -1,0 +1,14 @@
+# pubspec.yaml
+name: hotel_booking
+description: P12c - distributed booking laboratory.
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.25.0
+dependencies:
+  crypto: ^3.0.6
+  postgres: 3.5.20
+  redis: 4.1.0
+  shelf: 1.4.3
+  shelf_router: 1.1.5
