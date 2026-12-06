@@ -1,4 +1,4 @@
-name: Verify practice snapshots
+﻿name: Verify practice snapshots
 on: [push, pull_request, workflow_dispatch]
 jobs:
   dart:
@@ -6,7 +6,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        practice: [P03, P04, P05, P06, P07, P08, P09, P10, P11]
+        practice: [P03, P04, P05, P06, P07, P08, P09, P10, P11, P12]
     defaults:
       run:
         working-directory: ${{ matrix.practice }}
@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: dart-lang/setup-dart@v1
       - run: dart pub get
-      - run: dart analyze --no-fatal-infos --no-fatal-warnings
+      - run: dart analyze --no-fatal-warnings
       - if: matrix.practice == 'P03'
         run: dart run bin/hotel_booking.dart && dart run bin/hotel_booking.dart --race
       - if: matrix.practice != 'P03'
@@ -27,3 +27,4 @@ jobs:
         with:
           python-version: '3.12'
       - run: printf '\n' | python P02/starter/parent.py
+

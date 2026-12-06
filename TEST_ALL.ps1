@@ -8,7 +8,7 @@ if (Get-Command python -ErrorAction SilentlyContinue) {
     '' | py -3 P02/starter/parent.py; Check-Exit
 } else { Write-Warning 'Python unavailable: P02 smoke test skipped.' }
 Get-Command dart -ErrorAction Stop | Out-Null
-foreach ($n in 3..11) {
+foreach ($n in 3..12) {
     $folder = 'P{0:00}' -f $n
     Push-Location $folder
     try {
